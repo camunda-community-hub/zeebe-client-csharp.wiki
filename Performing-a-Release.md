@@ -1,19 +1,9 @@
 # Release Procedure
 
-## Ensure latest Gateway proto file
+## Ensure latest Gateway protobuf file
 
- Goto the '/gateway-protocol/csharp-protocol' and ensure that the zeebe dependency uses the latest Zeebe version.
- After that run mvn to copy the latest gateway protobuf file.
-
-```shell
-$ cd gateway-protocol/csharp-protocol/
-$ vim pom.xml # check zeebe dependency
-$ mvn clean install
-```
-
-After running maven the latest gateway protobuf file was downloaded and copied to the target folder.
-It is now possible to run either `gen-grpc.sh` or `win-gen-grpc.sh` depending on the current enviroment.
-This will generate the `Gateway.cs` and `GatewayGrpc.cs` files in the `Client/Impl/proto` directory.
+ Goto the 'generate-grpc/' and ensure that the zeebe version is the latest released Zeebe version.
+ Run 'gen-grpc.sh', which downloads the protobuf file and generates the `Gateway.cs` and `GatewayGrpc.cs` files in the `Client/Impl/proto` directory.
 
 ## Build the Client project
 
