@@ -26,6 +26,8 @@ vim Client/Client.nuspec
 ```shell
 cd Client/
 nuget pack Client.csproj -Prop Configuration=Release
+# alternative (if not created per default by build)
+dotnet pack --configuration Release --no-restore
 ```
 Use the release configuration if you build an release artifact under `bin/release`.
 
@@ -35,6 +37,9 @@ Use the release configuration if you build an release artifact under `bin/releas
 
 ```shell
 nuget push zb-client.0.2.0.nupkg API_KEY -Source https://api.nuget.org/v3/index.json
+# alternative
+dotnet nuget push zb-client.0.4.0.nupkg -k API_KEY -s https://api.nuget.org/v3/index.json
+
 ```
 
 You should see a similar output:
