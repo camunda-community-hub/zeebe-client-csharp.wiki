@@ -38,8 +38,7 @@ Use the release configuration if you build an release artifact under `bin/releas
 ```shell
 nuget push zb-client.0.2.0.nupkg API_KEY -Source https://api.nuget.org/v3/index.json
 # alternative
-dotnet nuget push zb-client.0.4.0.nupkg -k API_KEY -s https://api.nuget.org/v3/index.json
-
+dotnet nuget push Client/bin/Release/zb-client.1.0.0.nupkg -k $(cat credentials/APIKEY) -s  https://api.nuget.org/v3/index.json
 ```
 
 You should see a similar output:
