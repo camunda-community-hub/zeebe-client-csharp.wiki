@@ -63,3 +63,8 @@ Wait until the nuget package was verified.
 ## Release on github
 
  Create a new release with the corresponding version on github.
+
+## Docs
+
+ * Update the build number in the Doxygen file
+ * Generate new Doxygen docs via running `doxygen`
